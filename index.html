@@ -5,16 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CLAUDEAWA SMART Trader</title>
 <style>
-  body { margin:0; background:#fff7dc; font-family:Arial,sans-serif; text-align:center; }
-  h1 { color:#8a5a00; margin:16px 0 4px; }
-  .etat { display:inline-block; background:#ffe08a; border-radius:20px; padding:6px 14px; }
-  img { width:100%; max-width:480px; margin-top:12px; }
+  body { margin:0; background:#f5c542; font-family:Arial,sans-serif; }
+  .ecran { position:relative; max-width:480px; margin:0 auto; aspect-ratio:2/3;
+    container-type:inline-size;
+    background:url("file_0000000095988211a9a07fc94e879232.png") center/100% 100% no-repeat; }
+  .c { position:absolute; box-sizing:border-box; background:#fffaf0; border:2px solid #d4a017;
+    border-radius:14px; padding:2cqw 3cqw; font-size:3.6cqw; color:#222; }
+  .capital { left:5%; top:29.3%; width:57%; height:20.5%; }
+  .capital small { font-size:3.6cqw; }
+  .capital b { display:block; font-size:11cqw; margin:1cqw 0; }
+  .bin { left:5%; top:50.8%; width:44.5%; height:10.4%; }
+  .der { left:50.8%; top:50.8%; width:44.4%; height:10.4%; }
+  .c strong { display:block; font-size:5cqw; }
+  .nc { color:#a33; font-weight:bold; }
+  .ana { left:5%; top:62.6%; width:90%; height:9.6%; }
+  .btn { position:absolute; top:73.9%; height:7.5%; border:2px solid #b8860b; border-radius:14px;
+    font-weight:bold; font-size:4.6cqw; }
+  .start { left:6%; width:60%; background:#b8860b; color:#fff; }
+  .stop { left:67.4%; width:27.4%; background:#fffaf0; color:#333; }
 </style>
 </head>
 <body>
-  <h1>CLAUDEAWA SMART Trader</h1>
-  <div class="etat">🟢 EN LIGNE (page de test)</div>
-  <br>
-  <img src="file_0000000095988211a9a07fc94e879232.png" alt="Référence">
+<div class="ecran">
+  <div class="c capital">
+    <small>CAPITAL DE SIMULATION</small>
+    <b>— $</b>
+    <small>Aucun compte connecté</small>
+  </div>
+  <div class="c bin"><strong>BINANCE</strong><span class="nc">✖ Non connecté</span></div>
+  <div class="c der"><strong>DERIV</strong><span class="nc">✖ Non connecté</span></div>
+  <div class="c ana"><strong>Analyse Intelligente</strong><span id="msg">Robot à l'arrêt</span></div>
+  <button class="btn start" onclick="document.getElementById('msg').textContent='Serveur non connecté : aucune action possible pour l\'instant'">▶ Démarrer le Robot</button>
+  <button class="btn stop" onclick="document.getElementById('msg').textContent='Robot à l\'arrêt'">⏸ Arrêter</button>
+</div>
 </body>
 </html>
